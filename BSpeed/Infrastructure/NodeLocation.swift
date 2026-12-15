@@ -1,5 +1,6 @@
 import Foundation
 import Network
+import os
 
 struct NodeLocation: Equatable, Sendable {
     let region: String
@@ -41,7 +42,6 @@ struct NodeLocation: Equatable, Sendable {
         }
     }
 
-    private static let qqwry = QQWry.bundled()
     private static let v4 = XDB(version: 4)
     private static let v6 = XDB(version: 6)
 
@@ -53,9 +53,68 @@ struct NodeLocation: Equatable, Sendable {
         } else if let address = IPv6Address(ip), !address.isIPv4Mapped {
             bytes = address.rawValue
         } else { return nil }
-        let primary = qqwry?.find(bytes)
+        let primary = GeoIPStore.shared.current?.find(bytes)
         if let primary, primary.domestic { return primary }
         return (bytes.count == 4 ? v4 : v6)?.find(bytes) ?? primary
+    }
+}
+
+actor GeoIPStore {
+    static let shared = GeoIPStore(directory: URL.applicationSupportDirectory.appending(path: "BSpeed/GeoIP"))
+    private let file: URL
+    private nonisolated let imported: OSAllocatedUnfairLock<QQWry?>
+    private static let bundled = QQWry.bundled()
+
+    nonisolated var current: QQWry? { imported.withLock { $0 } ?? Self.bundled }
+    nonisolated var hasImport: Bool { imported.withLock { $0 != nil } }
+
+    init(directory: URL) {
+        let url = directory.appending(path: "qqwry.ipdb")
+        file = url
+        let saved = try? Data(contentsOf: url, options: .alwaysMapped)
+        imported = OSAllocatedUnfairLock(initialState: saved.flatMap(QQWry.init(data:)))
+    }
+
+    enum ImportError: LocalizedError {
+        case invalid
+        var errorDescription: String? { "请选择有效的 QQWry 标准版 .ipdb 文件（不超过 128 MB）。" }
+    }
+
+    func install(from source: URL) throws {
+        let scoped = source.startAccessingSecurityScopedResource()
+        defer { if scoped { source.stopAccessingSecurityScopedResource() } }
+        let values = try source.resourceValues(forKeys: [.fileSizeKey, .isRegularFileKey, .isSymbolicLinkKey])
+        guard source.pathExtension.lowercased() == "ipdb", values.isRegularFile == true,
+              values.isSymbolicLink != true, let size = values.fileSize, (4...134_217_728).contains(size)
+        else { throw ImportError.invalid }
+
+        let manager = FileManager.default
+        var folder = file.deletingLastPathComponent()
+        try manager.createDirectory(at: folder, withIntermediateDirectories: true)
+        var flags = URLResourceValues()
+        flags.isExcludedFromBackup = true
+        try folder.setResourceValues(flags)
+        let temporary = folder.appending(path: UUID().uuidString)
+        defer { try? manager.removeItem(at: temporary) }
+        try manager.copyItem(at: source, to: temporary)
+        let data = try Data(contentsOf: temporary, options: .alwaysMapped)
+        guard data.count == size, let database = QQWry(data: data),
+              database.find(Data([1, 1, 1, 1])) != nil || database.find(Data([223, 5, 5, 5])) != nil
+        else { throw ImportError.invalid }
+        // The mapped copy stays valid after rename, including for concurrent readers of the old file.
+        if manager.fileExists(atPath: file.path) {
+            _ = try manager.replaceItemAt(file, withItemAt: temporary)
+        } else {
+            try manager.moveItem(at: temporary, to: file)
+        }
+        imported.withLock { $0 = database }
+    }
+
+    func remove() throws {
+        if FileManager.default.fileExists(atPath: file.path) {
+            try FileManager.default.removeItem(at: file)
+        }
+        imported.withLock { $0 = nil }
     }
 }
 

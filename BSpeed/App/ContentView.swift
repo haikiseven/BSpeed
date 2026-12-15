@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 struct ContentView: View {
     @Environment(\.dashboard) private var palette
@@ -376,6 +377,7 @@ private struct SettingsView: View {
                 Section {
                     Toggle("自动保存记录", isOn: Binding(get: { config.autoSave ?? true }, set: { config.autoSave = $0 }))
                     Toggle("隐藏公网 IP", isOn: $protectIP)
+                    GeoIPMenu()
                     Picker("外观", selection: $appearance) {
                         Text("跟随系统").tag(Appearance.system)
                         Text("浅色").tag(Appearance.light)
@@ -420,6 +422,59 @@ private struct SettingsView: View {
                     .contentTransition(.numericText(value: Double(count.wrappedValue)))
                     .animation(reduceMotion ? nil : .snappy(duration: 0.2), value: count.wrappedValue)
             }
+        }
+    }
+}
+
+private struct GeoIPMenu: View {
+    @State private var selecting = false
+    @State private var removing = false
+    @State private var busy = false
+    @State private var errorText: String?
+    @State private var imported = GeoIPStore.shared.hasImport
+    @State private var hasQQWry = GeoIPStore.shared.current != nil
+
+    var body: some View {
+        Menu {
+            Button(imported ? "替换 QQWry" : "导入 QQWry", systemImage: "square.and.arrow.down") {
+                selecting = true
+            }
+            if imported {
+                Button("移除导入的数据库", systemImage: "trash", role: .destructive) { removing = true }
+            }
+        } label: {
+            HStack {
+                Text("IP 归属地").foregroundStyle(.primary)
+                Spacer()
+                if busy { ProgressView().controlSize(.small) }
+                Text(hasQQWry ? "QQWry" : "ip2region").foregroundStyle(.secondary)
+                Image(systemName: "chevron.up.chevron.down").font(.caption).foregroundStyle(.secondary)
+            }
+        }
+        .disabled(busy)
+        .fileImporter(isPresented: $selecting, allowedContentTypes: [.data]) { result in
+            switch result {
+            case .success(let url): update { try await GeoIPStore.shared.install(from: url) }
+            case .failure(let error): errorText = error.localizedDescription
+            }
+        }
+        .confirmationDialog("移除导入的 QQWry 数据库？", isPresented: $removing, titleVisibility: .visible) {
+            Button("移除", role: .destructive) { update { try await GeoIPStore.shared.remove() } }
+        }
+        .alert("数据库更新失败", isPresented: Binding(get: { errorText != nil }, set: { if !$0 { errorText = nil } })) {
+            Button("好") { errorText = nil }
+        } message: { Text(errorText ?? "") }
+    }
+
+    private func update(_ action: @escaping @MainActor () async throws -> Void) {
+        busy = true
+        Task {
+            defer { busy = false }
+            do {
+                try await action()
+                imported = GeoIPStore.shared.hasImport
+                hasQQWry = GeoIPStore.shared.current != nil
+            } catch { errorText = error.localizedDescription }
         }
     }
 }

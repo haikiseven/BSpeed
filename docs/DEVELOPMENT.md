@@ -14,7 +14,7 @@ xcodebuild -project BSpeed.xcodeproj -scheme BSpeed -sdk iphonesimulator \
 
 ## 离线归属地
 
-默认使用 ip2region。可选的 QQWry 标准版放在 `BSpeed/Resources/GeoIP/qqwry.ipdb`，重新构建后优先用于国内地址。该文件不随仓库提供，请确认数据授权后再使用或分发。
+默认使用 ip2region。在「测速设置 > IP 归属地」导入 QQWry 标准版后，国内地址优先使用导入的库。应用只在本机保存副本，移除后恢复内置库。公开 IPA 不含 QQWry。
 
 ## CNSpeed
 
