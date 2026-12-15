@@ -1,0 +1,15 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.build/
+
+# Local signing and exported builds
+*.mobileprovision
+*.p12
+*.p8
+*.ipa
+*.xcarchive/
+
+# Supply the licensed database locally before building.
+*.ipdb

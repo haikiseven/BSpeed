@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		096C31C1D988AB9497F67B60 /* ProtocolModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DCD196EA9E95028C666B8B4 /* ProtocolModels.swift */; };
+		2A805D0C9CA695F56E2C99F0 /* GeoIP in Resources */ = {isa = PBXBuildFile; fileRef = BBBF8C9C16E41C3219B37EB2 /* GeoIP */; };
+		35D9EB60CDD3C861359CB611 /* PublicIP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E38C6B87428396C32099776 /* PublicIP.swift */; };
+		3613DA4D91EC3899489387A0 /* NodeLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5E9CFC2FFD1B3A71FBABA0B /* NodeLocation.swift */; };
+		4DA976F9ADAB437E1EB1528B /* BSpeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60585BED7758EBD33F82D4F0 /* BSpeedApp.swift */; };
+		4EA609AC6ABF6EF32E751D83 /* NodeLatency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292A2565BDFCBEC8A753D275 /* NodeLatency.swift */; };
+		547EEECCE763A9C3A31FD3D9 /* IperfTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = D59F0D06BEC7D268FF6138EE /* IperfTransport.swift */; };
+		56506C915269110199637687 /* SpeedTestEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4561E6B2DA34E2967354DD9F /* SpeedTestEngine.swift */; };
+		7B1D0C45B31067ED1EB9E064 /* NodeConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 248AD859F0CDDDBAA689B43F /* NodeConnection.swift */; };
+		7D3CFAAE25B03E927FF3C523 /* NodePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84400620B997216BC24EDB87 /* NodePickerView.swift */; };
+		863F7590F8EE89964B686A7C /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3051E96EC7920930C7F9BD65 /* HistoryView.swift */; };
+		8BC09C660B84A1CE255FA7BB /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B13E0557FB8642BBB3E034E /* AboutView.swift */; };
+		A318584989DB97F3B51B6695 /* SpeedTestModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34E17F02B2A9E4490FCC6C5 /* SpeedTestModels.swift */; };
+		BA587F57941DADBCDB888CAA /* RunningTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59C4B35EB47DAFC088513DB5 /* RunningTestView.swift */; };
+		BDC2D8E3685B7D27C45FCE8D /* ControlAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF1EAC37B4A3B856754D6D6 /* ControlAPIClient.swift */; };
+		C629DF2610407F91D44A1F46 /* CDNTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C0AC09B28E3EED1EB60DD4 /* CDNTransport.swift */; };
+		CC02D19F3622F0B253249CCB /* SpeedSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E2A4B1B417553BFE98C1122 /* SpeedSampler.swift */; };
+		CC0577B91AA0FFC254D3C6FC /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6C8C06DFB9E85DEBE8BF932 /* ResultView.swift */; };
+		D81E04527C7782EF957CDC2D /* NodeSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE8B8445B4DB482E84C7A5CD /* NodeSelection.swift */; };
+		E38F738A9682851A3BA342CE /* ip2region-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1AB37F0C2343A31AC7A67196 /* ip2region-LICENSE.txt */; };
+		E84A8A5254E4BE1B5CF79A42 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3C3785E6166F2E945B28791E /* Assets.xcassets */; };
+		EAE848CCD2D9F14B95360BF7 /* RealSpeedTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89211F4471957254676B5D4D /* RealSpeedTransport.swift */; };
+		EDB8F4683F68EB7F843A402C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1BE9CC79160066A5ED618F5 /* ContentView.swift */; };
+		F5C0FF53AE9D1FEA738AB174 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8B11D6AC07A30DCD0A25487 /* NetworkMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B13E0557FB8642BBB3E034E /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		1AB37F0C2343A31AC7A67196 /* ip2region-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "ip2region-LICENSE.txt"; sourceTree = "<group>"; };
+		248AD859F0CDDDBAA689B43F /* NodeConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeConnection.swift; sourceTree = "<group>"; };
+		292A2565BDFCBEC8A753D275 /* NodeLatency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeLatency.swift; sourceTree = "<group>"; };
+		3051E96EC7920930C7F9BD65 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3BF1EAC37B4A3B856754D6D6 /* ControlAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlAPIClient.swift; sourceTree = "<group>"; };
+		3C3785E6166F2E945B28791E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4561E6B2DA34E2967354DD9F /* SpeedTestEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTestEngine.swift; sourceTree = "<group>"; };
+		4952D1374824BCE77D47A726 /* BSpeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BSpeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E2A4B1B417553BFE98C1122 /* SpeedSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedSampler.swift; sourceTree = "<group>"; };
+		59C4B35EB47DAFC088513DB5 /* RunningTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningTestView.swift; sourceTree = "<group>"; };
+		5DCD196EA9E95028C666B8B4 /* ProtocolModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolModels.swift; sourceTree = "<group>"; };
+		60585BED7758EBD33F82D4F0 /* BSpeedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BSpeedApp.swift; sourceTree = "<group>"; };
+		84400620B997216BC24EDB87 /* NodePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodePickerView.swift; sourceTree = "<group>"; };
+		89211F4471957254676B5D4D /* RealSpeedTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealSpeedTransport.swift; sourceTree = "<group>"; };
+		9E38C6B87428396C32099776 /* PublicIP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicIP.swift; sourceTree = "<group>"; };
+		A1BE9CC79160066A5ED618F5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A34E17F02B2A9E4490FCC6C5 /* SpeedTestModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTestModels.swift; sourceTree = "<group>"; };
+		A4C0AC09B28E3EED1EB60DD4 /* CDNTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDNTransport.swift; sourceTree = "<group>"; };
+		A6C8C06DFB9E85DEBE8BF932 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		A8B11D6AC07A30DCD0A25487 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		BBBF8C9C16E41C3219B37EB2 /* GeoIP */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GeoIP; path = BSpeed/Resources/GeoIP; sourceTree = SOURCE_ROOT; };
+		D59F0D06BEC7D268FF6138EE /* IperfTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IperfTransport.swift; sourceTree = "<group>"; };
+		EC3B439FEBE4985B432C197A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F5E9CFC2FFD1B3A71FBABA0B /* NodeLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeLocation.swift; sourceTree = "<group>"; };
+		FE8B8445B4DB482E84C7A5CD /* NodeSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeSelection.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3341113FA9B82EA0DE8596D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4952D1374824BCE77D47A726 /* BSpeed.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4050F4A0BA39AAF3B16F2F55 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FE8B8445B4DB482E84C7A5CD /* NodeSelection.swift */,
+				A34E17F02B2A9E4490FCC6C5 /* SpeedTestModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4A408595BDA6305F11C3688D /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				3BF1EAC37B4A3B856754D6D6 /* ControlAPIClient.swift */,
+				5DCD196EA9E95028C666B8B4 /* ProtocolModels.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		60457088640C3F73F9A54896 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				F5E9CFC2FFD1B3A71FBABA0B /* NodeLocation.swift */,
+				4A408595BDA6305F11C3688D /* Protocol */,
+				DB8041A10A7C1B300DA7350C /* Transport */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		6595A617664B8E30ED247DB1 = {
+			isa = PBXGroup;
+			children = (
+				F0275412B620505689D2612C /* BSpeed */,
+				3341113FA9B82EA0DE8596D4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		734D555A3892C14AE3B8A77A /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				DA78F87BBC1C7618B5AC7847 /* Result */,
+				8BDA9FADCD17844FCFDDFD67 /* RunningTest */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		8BDA9FADCD17844FCFDDFD67 /* RunningTest */ = {
+			isa = PBXGroup;
+			children = (
+				59C4B35EB47DAFC088513DB5 /* RunningTestView.swift */,
+			);
+			path = RunningTest;
+			sourceTree = "<group>";
+		};
+		B57A632348F1F0FB1B50CA20 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0B13E0557FB8642BBB3E034E /* AboutView.swift */,
+				3C3785E6166F2E945B28791E /* Assets.xcassets */,
+				60585BED7758EBD33F82D4F0 /* BSpeedApp.swift */,
+				A1BE9CC79160066A5ED618F5 /* ContentView.swift */,
+				84400620B997216BC24EDB87 /* NodePickerView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C4245054347AB902BFCAB29E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BBBF8C9C16E41C3219B37EB2 /* GeoIP */,
+				EC3B439FEBE4985B432C197A /* Info.plist */,
+				1AB37F0C2343A31AC7A67196 /* ip2region-LICENSE.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DA78F87BBC1C7618B5AC7847 /* Result */ = {
+			isa = PBXGroup;
+			children = (
+				3051E96EC7920930C7F9BD65 /* HistoryView.swift */,
+				A6C8C06DFB9E85DEBE8BF932 /* ResultView.swift */,
+			);
+			path = Result;
+			sourceTree = "<group>";
+		};
+		DB8041A10A7C1B300DA7350C /* Transport */ = {
+			isa = PBXGroup;
+			children = (
+				A4C0AC09B28E3EED1EB60DD4 /* CDNTransport.swift */,
+				D59F0D06BEC7D268FF6138EE /* IperfTransport.swift */,
+				A8B11D6AC07A30DCD0A25487 /* NetworkMonitor.swift */,
+				248AD859F0CDDDBAA689B43F /* NodeConnection.swift */,
+				292A2565BDFCBEC8A753D275 /* NodeLatency.swift */,
+				9E38C6B87428396C32099776 /* PublicIP.swift */,
+				89211F4471957254676B5D4D /* RealSpeedTransport.swift */,
+				4E2A4B1B417553BFE98C1122 /* SpeedSampler.swift */,
+			);
+			path = Transport;
+			sourceTree = "<group>";
+		};
+		F0275412B620505689D2612C /* BSpeed */ = {
+			isa = PBXGroup;
+			children = (
+				B57A632348F1F0FB1B50CA20 /* App */,
+				F30030B92932B9A63C7016D1 /* Domain */,
+				734D555A3892C14AE3B8A77A /* Features */,
+				60457088640C3F73F9A54896 /* Infrastructure */,
+				C4245054347AB902BFCAB29E /* Resources */,
+			);
+			path = BSpeed;
+			sourceTree = "<group>";
+		};
+		F30030B92932B9A63C7016D1 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				4561E6B2DA34E2967354DD9F /* SpeedTestEngine.swift */,
+				4050F4A0BA39AAF3B16F2F55 /* Models */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		38A3A19EA4CEE43949225144 /* BSpeed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 893F8C96201C655184ED9918 /* Build configuration list for PBXNativeTarget "BSpeed" */;
+			buildPhases = (
+				C915A53D02C8B9CC4552344A /* Sources */,
+				AE9E15514E7EB06182FDDD33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BSpeed;
+			packageProductDependencies = (
+			);
+			productName = BSpeed;
+			productReference = 4952D1374824BCE77D47A726 /* BSpeed.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A8E01CD7C80AF65DFA4CC3FF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					38A3A19EA4CEE43949225144 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 591A194628CD7A653375354A /* Build configuration list for PBXProject "BSpeed" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6595A617664B8E30ED247DB1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3341113FA9B82EA0DE8596D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				38A3A19EA4CEE43949225144 /* BSpeed */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AE9E15514E7EB06182FDDD33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E84A8A5254E4BE1B5CF79A42 /* Assets.xcassets in Resources */,
+				2A805D0C9CA695F56E2C99F0 /* GeoIP in Resources */,
+				E38F738A9682851A3BA342CE /* ip2region-LICENSE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C915A53D02C8B9CC4552344A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BC09C660B84A1CE255FA7BB /* AboutView.swift in Sources */,
+				4DA976F9ADAB437E1EB1528B /* BSpeedApp.swift in Sources */,
+				C629DF2610407F91D44A1F46 /* CDNTransport.swift in Sources */,
+				EDB8F4683F68EB7F843A402C /* ContentView.swift in Sources */,
+				BDC2D8E3685B7D27C45FCE8D /* ControlAPIClient.swift in Sources */,
+				863F7590F8EE89964B686A7C /* HistoryView.swift in Sources */,
+				547EEECCE763A9C3A31FD3D9 /* IperfTransport.swift in Sources */,
+				F5C0FF53AE9D1FEA738AB174 /* NetworkMonitor.swift in Sources */,
+				7B1D0C45B31067ED1EB9E064 /* NodeConnection.swift in Sources */,
+				4EA609AC6ABF6EF32E751D83 /* NodeLatency.swift in Sources */,
+				3613DA4D91EC3899489387A0 /* NodeLocation.swift in Sources */,
+				7D3CFAAE25B03E927FF3C523 /* NodePickerView.swift in Sources */,
+				D81E04527C7782EF957CDC2D /* NodeSelection.swift in Sources */,
+				096C31C1D988AB9497F67B60 /* ProtocolModels.swift in Sources */,
+				35D9EB60CDD3C861359CB611 /* PublicIP.swift in Sources */,
+				EAE848CCD2D9F14B95360BF7 /* RealSpeedTransport.swift in Sources */,
+				CC0577B91AA0FFC254D3C6FC /* ResultView.swift in Sources */,
+				BA587F57941DADBCDB888CAA /* RunningTestView.swift in Sources */,
+				CC02D19F3622F0B253249CCB /* SpeedSampler.swift in Sources */,
+				56506C915269110199637687 /* SpeedTestEngine.swift in Sources */,
+				A318584989DB97F3B51B6695 /* SpeedTestModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2700EE12E947802AD0C9A28C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		687ABF968E7BFE0DD16513E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BSpeed/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bspeed.personal;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AF58F260CC5A4B6885B17631 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F1BB4724A274F88B751AFB1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BSpeed/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bspeed.personal;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		591A194628CD7A653375354A /* Build configuration list for PBXProject "BSpeed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2700EE12E947802AD0C9A28C /* Debug */,
+				AF58F260CC5A4B6885B17631 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		893F8C96201C655184ED9918 /* Build configuration list for PBXNativeTarget "BSpeed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1BB4724A274F88B751AFB1C /* Debug */,
+				687ABF968E7BFE0DD16513E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A8E01CD7C80AF65DFA4CC3FF /* Project object */;
+}
